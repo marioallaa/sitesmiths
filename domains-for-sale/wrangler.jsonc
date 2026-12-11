@@ -1,0 +1,29 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "goldenhands-domains-for-sale",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "account_id": "350d7583e2126fde14ee9b2584966e71",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "rules": [
+    { "type": "Data", "globs": ["**/*.jpg", "**/*.png"], "fallthrough": false },
+    { "type": "Text", "globs": ["**/*.svg"], "fallthrough": false }
+  ],
+  "vars": { "LASTMOD": "2026-12-11" },
+  "kv_namespaces": [
+    { "binding": "QUOTES", "id": "eda8b3f6161a4b6f81e29e2de8236347" }
+  ],
+  "send_email": [
+    { "name": "EMAIL", "destination_address": "mario@hartsmith.co.uk" }
+  ],
+  "routes": [
+    { "pattern": "goldenhands.uk", "custom_domain": true },
+    { "pattern": "www.goldenhands.uk", "custom_domain": true },
+    { "pattern": "mrgoldenhands.uk", "custom_domain": true },
+    { "pattern": "www.mrgoldenhands.uk", "custom_domain": true },
+    { "pattern": "mrgoldenhands.co.uk", "custom_domain": true },
+    { "pattern": "www.mrgoldenhands.co.uk", "custom_domain": true }
+  ]
+}
