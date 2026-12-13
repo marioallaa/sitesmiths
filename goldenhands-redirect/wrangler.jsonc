@@ -1,0 +1,11 @@
+{
+  "name": "goldenhands-apex-redirect",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "account_id": "350d7583e2126fde14ee9b2584966e71",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "goldenhands.uk", "custom_domain": true }
+  ]
+}
