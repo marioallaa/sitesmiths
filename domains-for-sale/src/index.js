@@ -3,16 +3,14 @@ import { esc, renderMessagePage, renderPage } from "./page.js";
 import faviconSvg from "../assets/favicon.svg";
 import favicon32 from "../assets/favicon-32.png";
 import appleTouch from "../assets/apple-touch-icon.png";
-import ogGoldenhands from "../assets/og/goldenhands.uk.jpg";
 import ogMrGoldenhands from "../assets/og/mrgoldenhands.uk.jpg";
 import ogMrGoldenhandsCo from "../assets/og/mrgoldenhands.co.uk.jpg";
 
-const SENDER = { email: "quotes@mrgoldenhands.uk", name: "Golden Hands Domains" };
+const SENDER = { email: "quotes@mrgoldenhands.uk", name: "Mr Golden Hands Domains" };
 const STATIC = {
   "/favicon.svg": [faviconSvg, "image/svg+xml"],
   "/favicon-32.png": [favicon32, "image/png"],
   "/apple-touch-icon.png": [appleTouch, "image/png"],
-  "/og/goldenhands.uk.jpg": [ogGoldenhands, "image/jpeg"],
   "/og/mrgoldenhands.uk.jpg": [ogMrGoldenhands, "image/jpeg"],
   "/og/mrgoldenhands.co.uk.jpg": [ogMrGoldenhandsCo, "image/jpeg"],
 };

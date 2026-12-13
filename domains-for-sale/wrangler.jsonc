@@ -19,8 +19,6 @@
     { "name": "EMAIL", "destination_address": "mario@hartsmith.co.uk" }
   ],
   "routes": [
-    { "pattern": "goldenhands.uk", "custom_domain": true },
-    { "pattern": "www.goldenhands.uk", "custom_domain": true },
     { "pattern": "mrgoldenhands.uk", "custom_domain": true },
     { "pattern": "www.mrgoldenhands.uk", "custom_domain": true },
     { "pattern": "mrgoldenhands.co.uk", "custom_domain": true },

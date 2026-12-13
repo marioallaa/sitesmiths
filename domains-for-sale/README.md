@@ -1,9 +1,8 @@
-# Golden Hands domains for sale
+# Mr Golden Hands domains for sale
 
 One Cloudflare Worker (`goldenhands-domains-for-sale`) serves a "this domain is for sale"
 landing page on:
 
-- https://goldenhands.uk
 - https://mrgoldenhands.uk
 - https://mrgoldenhands.co.uk
 
@@ -13,7 +12,7 @@ landing page on:
 
 - Domain-specific title, description, copy, canonical URL, Open Graph / Twitter share image
 - JSON-LD (WebSite, WebPage, FAQPage), `robots.txt`, `sitemap.xml`
-- The full collection with cross-links and a bundle option
+- Both domains with cross-links and a bundle option
 - A quote form (`POST /api/quote`) plus the contact email `mario@hartsmith.co.uk`
 
 ## Quote requests
@@ -45,4 +44,5 @@ npx wrangler deploy              # needs CLOUDFLARE_API_TOKEN for the account in
 
 Images are bundled into the Worker as modules (not Workers static assets).
 
-See `DNS-BACKUP.md` for the `www.goldenhands.uk` record that was replaced.
+goldenhands.uk was served by this Worker from 2026-12-11 to 2026-12-13 and has since been restored to its
+original Vercel setup; see `DNS-BACKUP.md`.

@@ -115,8 +115,8 @@ function faqItems(d) {
       a: `Prices are agreed per enquiry. Send a quote request with your budget or offer and you will get a reply with a price. There is no obligation to buy.`,
     },
     {
-      q: "Can I buy all three Golden Hands domains together?",
-      a: "Yes. goldenhands.uk, mrgoldenhands.uk and mrgoldenhands.co.uk can be bought individually or as a bundle. Choose the bundle option in the quote form to ask for a bundle price.",
+      q: "Can I buy both Mr Golden Hands domains together?",
+      a: "Yes. mrgoldenhands.uk and mrgoldenhands.co.uk can be bought individually or together as a pair. Choose the bundle option in the quote form to ask for a bundle price.",
     },
     {
       q: "How does the transfer work?",
@@ -228,16 +228,16 @@ export function renderPage(host, { year = new Date().getFullYear() } = {}) {
   <ul class="chips">
     <li>Buy outright, full ownership</li>
     <li>Fast, secure transfer</li>
-    <li>Bundle with the matching domains</li>
+    <li>Bundle with the matching domain</li>
   </ul>
 </div></section>
 
 <section class="alt" id="domains" aria-labelledby="h-domains"><div class="wrap">
-  <h2 id="h-domains" class="serif">The Golden Hands domain collection</h2>
-  <p class="sub">Three matching UK domains, available separately or together. Secure the whole brand across .uk and .co.uk before someone else does.</p>
+  <h2 id="h-domains" class="serif">The Mr Golden Hands domains</h2>
+  <p class="sub">Two matching UK domains, .uk and .co.uk, available separately or together. Secure the whole brand before someone else does.</p>
   <div class="grid g3">${domainCards}</div>
   <div class="bundle">
-    <div><strong class="serif">Want the full set?</strong><br><span style="color:var(--muted)">Ask for a bundle price on all three: ${DOMAIN_ORDER.map((n) => esc(n)).join(", ")}.</span></div>
+    <div><strong class="serif">Want both?</strong><br><span style="color:var(--muted)">Ask for a bundle price on the pair: ${DOMAIN_ORDER.map((n) => esc(n)).join(", ")}.</span></div>
     <a class="btn btn-gold" href="#quote" data-pick="${esc(BUNDLE_LABEL)}">Quote for the bundle</a>
   </div>
 </div></section>
@@ -267,7 +267,7 @@ export function renderPage(host, { year = new Date().getFullYear() } = {}) {
 
 <section id="quote" aria-labelledby="h-quote"><div class="wrap">
   <h2 id="h-quote" class="serif">Request a quote</h2>
-  <p class="sub">Interested in ${esc(d.name)} or the full Golden Hands collection? Send your details and we will come back to you with a price.</p>
+  <p class="sub">Interested in ${esc(d.name)} or both Mr Golden Hands domains? Send your details and we will come back to you with a price.</p>
   <div class="quote">
     <form class="card" id="quote-form" method="post" action="/api/quote" novalidate>
       <div class="row">
@@ -293,7 +293,7 @@ export function renderPage(host, { year = new Date().getFullYear() } = {}) {
       <p>Write to the owner directly. Please mention which domain you are interested in.</p>
       <p style="margin-top:16px"><a class="email" href="${esc(mailto)}">${esc(CONTACT_EMAIL)}</a></p>
       <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
-      <p style="font-size:15px">Domains in this collection:</p>
+      <p style="font-size:15px">Domains for sale:</p>
       <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">${DOMAIN_ORDER.map((n) => `<li>${n === d.name ? `<strong style="color:var(--text)">${esc(n)}</strong>` : `<a href="https://${esc(n)}/">${esc(n)}</a>`}</li>`).join("")}</ul>
     </aside>
   </div>

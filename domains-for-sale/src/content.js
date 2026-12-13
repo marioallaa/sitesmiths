@@ -1,28 +1,9 @@
 // Domain portfolio and copy. Edit here to change what each site says.
 
 export const CONTACT_EMAIL = "mario@hartsmith.co.uk";
-export const DEFAULT_DOMAIN = "goldenhands.uk";
+export const DEFAULT_DOMAIN = "mrgoldenhands.uk";
 
 export const DOMAINS = {
-  "goldenhands.uk": {
-    name: "goldenhands.uk",
-    short: "Golden Hands",
-    badge: "Flagship name",
-    title: "goldenhands.uk is for sale | Premium UK domain – request a quote",
-    description:
-      "goldenhands.uk is for sale. A short, premium .uk domain for decorators, builders, handymen, beauty and wellness brands. Request a quote today.",
-    lead:
-      "A short, premium .uk name with instant meaning: skilled, trusted, golden hands. A ready-made brand for decorators, builders, handymen, beauty and wellness businesses across the UK.",
-    card: "The shortest, strongest version of the name. Two simple words, no hyphens, no numbers.",
-    perfectFor: [
-      "Painters & decorators",
-      "Builders & renovations",
-      "Handyman services",
-      "Massage & wellness",
-      "Beauty & nails",
-      "Crafts & makers",
-    ],
-  },
   "mrgoldenhands.uk": {
     name: "mrgoldenhands.uk",
     short: "Mr Golden Hands",
@@ -63,6 +44,6 @@ export const DOMAINS = {
   },
 };
 
-export const DOMAIN_ORDER = ["goldenhands.uk", "mrgoldenhands.uk", "mrgoldenhands.co.uk"];
+export const DOMAIN_ORDER = ["mrgoldenhands.uk", "mrgoldenhands.co.uk"];
 
-export const BUNDLE_LABEL = "All three domains (bundle)";
+export const BUNDLE_LABEL = "Both domains (bundle)";

@@ -6,7 +6,6 @@ const path = require("path");
 
 const PUBLIC = path.join(__dirname, "..", "assets");
 const DOMAINS = [
-  ["goldenhands.uk", "Premium UK domain"],
   ["mrgoldenhands.uk", "Brandable UK domain"],
   ["mrgoldenhands.co.uk", "Trusted .co.uk domain"],
 ];

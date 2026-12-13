@@ -12,3 +12,9 @@ To restore the Vercel site: remove the `www.goldenhands.uk` custom domain from t
 
 The Zoho Mail records (MX, SPF, DKIM, zmverify) and the `_vercel` TXT record on
 goldenhands.uk were left untouched.
+
+## Restored 2026-12-13
+
+goldenhands.uk and www.goldenhands.uk were detached from the Worker and the CNAME above was
+recreated exactly (DNS only, TTL 600). www.goldenhands.uk serves the Vercel site again; the bare
+goldenhands.uk has no web record, as before. goldenhands.uk is no longer listed on the for-sale pages.
